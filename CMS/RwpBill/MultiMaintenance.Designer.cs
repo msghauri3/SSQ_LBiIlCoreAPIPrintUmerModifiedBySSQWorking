@@ -1933,6 +1933,8 @@
             this.xrTableCell68.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell68.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[Fine]")});
             this.xrTableCell68.Font = new DevExpress.Drawing.DXFont("Verdana", 7F);
             this.xrTableCell68.ForeColor = System.Drawing.Color.Black;
             this.xrTableCell68.Multiline = true;
@@ -2303,8 +2305,8 @@
             this.xrTableCell94.StylePriority.UseBorders = false;
             this.xrTableCell94.StylePriority.UseFont = false;
             this.xrTableCell94.StylePriority.UseTextAlignment = false;
-            this.xrTableCell94.Text = "Faysal Bank (3130301900222505)\r\nFacilitation Center Bahrial-Alfalah plaza(only Ca" +
-    "sh)\r\nFacilitation Center Bahira Orchard \r\n(only Cash)\r\n";
+            this.xrTableCell94.Text = "Faysal Bank (PK19FAYS3130301900222505)\r\nFacilitation Center Bahrial-Alfalah plaza" +
+    "(only Cash)\r\nFacilitation Center Bahira Orchard \r\n(only Cash)\r\n";
             this.xrTableCell94.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
             this.xrTableCell94.Weight = 3.0240676281386905D;
             // 
